@@ -1,6 +1,5 @@
-## SQL Server Download
+## SQL Server and .Net Framework Download
 
-### Downloads:
 [Microsoft® SQL Server® 2014 Express](https://www.microsoft.com/pt-br/download/details.aspx?id=42299)
 
 [Microsoft .NET Framework 3.5 Service Pack 1](https://www.microsoft.com/pt-br/download/confirmation.aspx?id=25150)
@@ -13,7 +12,7 @@ Change ```NT Service\MSSQL$SQLEXPRESS``` to ```NT AUTHORITY\NETWORK SERVICE``` i
 ![change_account_name](https://github.com/Carollita/sql-exercises/assets/76400227/36ebd9f5-c0fb-44b6-9f3b-f992da67ebf0)
 
 
-### Authentication mode
+**Authentication mode**
 
 **[Integrated Windows Authentication](https://www.visualsvn.com/support/topic/00180/)**
 
