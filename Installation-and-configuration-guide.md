@@ -4,7 +4,7 @@
 
 [Microsoft .NET Framework 3.5 Service Pack 1](https://www.microsoft.com/pt-br/download/confirmation.aspx?id=25150)
 
-Install Microsoft .NET Framework 3.5 Service Pack 1 is necessary if occours de error:
+Install Microsoft .NET Framework 3.5 Service Pack 1 is necessary if occours the error:
 ![net_error](https://github.com/Carollita/sql-exercises/assets/76400227/a0a5585b-a0dc-4029-9688-8aa262c943a4)
 
 Change ```NT Service\MSSQL$SQLEXPRESS``` to ```NT AUTHORITY\NETWORK SERVICE``` in account name.
